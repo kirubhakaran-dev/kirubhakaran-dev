@@ -8,7 +8,6 @@ on:
         required: true
         options:
           - pixel
-          - green
 permissions:
   contents: write
 concurrency:
@@ -28,7 +27,7 @@ jobs:
         run: |
           set -euo pipefail
           case "$THEME" in
-            pixel|green) ;;
+            pixel) ;;
             *) exit 1 ;;
           esac
           file="repos/$GITHUB_REPOSITORY/contents/README.md"
