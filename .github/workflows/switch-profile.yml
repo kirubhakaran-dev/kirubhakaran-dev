@@ -1,0 +1,45 @@
+name: Switch Profile Theme
+on:
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: Profile to display
+        type: choice
+        required: true
+        options:
+          - pixel
+          - green
+permissions:
+  contents: write
+concurrency:
+  group: profile-theme
+  cancel-in-progress: false
+jobs:
+  switch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Publish only the chosen README
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THEME: ${{ inputs.theme }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$THEME" in
+            pixel|green) ;;
+            *) exit 1 ;;
+          esac
+          file="repos/$GITHUB_REPOSITORY/contents/README.md"
+          gh api "$file?ref=main" > current.json
+          gh api "$file?ref=design-$THEME" > selected.json
+          old=$(jq -er .sha current.json)
+          new=$(jq -er .sha selected.json)
+          if [[ "$old" == "$new" ]]; then
+            echo "$THEME is already active."
+            exit 0
+          fi
+          content=$(jq -er .content selected.json | tr -d '\n')
+          test -n "$content"
+          gh api --method PUT "$file" -f branch=main -f sha="$old" -f content="$content" -f message="Display $THEME profile" --jq .content.sha | grep -Fx "$new"
