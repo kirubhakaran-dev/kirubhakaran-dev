@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./intro-dark.svg"><img src="./intro-light.svg" width="100%" alt="Kirubhakaran R | Java Full Stack Developer in Chennai, India. Open to entry-level roles."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./portrait-grid40-dark.svg"><img src="./portrait-grid40-light.svg" width="100%" alt="Kirubhakaran R | Java Full Stack Developer in Chennai, India. Open to entry-level roles."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg"><img src="./about-light.svg" width="100%" alt="I build Spring Boot REST APIs with MySQL and React storefronts. MSc Mathematics, Alagappa University."></picture>
 
