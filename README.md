@@ -1,28 +1,21 @@
-# Hi, I'm Kirubhakaran R
+<picture><source media="(prefers-color-scheme: dark)" srcset="./intro-dark.svg"><img src="./intro-light.svg" width="100%" alt="Kirubhakaran R | Java Full Stack Developer in Chennai, India. Open to entry-level roles."></picture>
 
-I'm a Java full-stack developer based in Chennai, India. I build web interfaces with React and REST APIs with Spring Boot and MySQL. I'm looking for an entry-level Java full-stack role.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg"><img src="./about-light.svg" width="100%" alt="I build Spring Boot REST APIs with MySQL and React storefronts. MSc Mathematics, Alagappa University."></picture>
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/kirubhakaran-r-dev/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg"><img src="./stack-light.svg" width="100%" alt="Java, Spring Boot, MySQL, React, JavaScript, Bootstrap, Git and Postman"></picture>
 
-## Selected projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="./stats-dark.svg"><img src="./stats-light.svg" width="49%" alt="248 contributions, 57 active days, 14 public repositories"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./languages-dark.svg"><img src="./languages-light.svg" width="49%" alt="Primary language of 11 classified public repos: 7 HTML, 3 JavaScript, 1 Java"></picture>
 
-### [Tricolor Mart](https://github.com/kirubhakaran-dev/tricolor-mart)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./calendar-dark.svg"><img src="./calendar-light.svg" width="100%" alt="Longest streak in this calendar was 10 days, March 30 to April 8, 2026."></picture>
 
-I built a React storefront where shoppers can combine keyword searches with category, price and rating filters. I used React Context and local storage to keep the cart and wishlist available across visits. JSON Server provides the mock REST API.
+<sub>Snapshot from 25 December 2026 · Language percentages count public repositories with a detected primary language.</sub>
 
-### [RK Racing](https://github.com/kirubhakaran-dev/Rk_Racing-webpage)
+## Selected work
 
-I built a multi-page motorsport website using HTML and CSS. Visitors can explore the team and vehicles through shared navigation across the site.
+<a href="https://github.com/kirubhakaran-dev/tricolor-mart"><picture><source media="(prefers-color-scheme: dark)" srcset="./project0-dark.svg"><img src="./project0-light.svg" width="49%" alt="Tricolor Mart · React storefront with search, filters and a persistent cart"></picture></a> <a href="https://github.com/kirubhakaran-dev/Rk_Racing-webpage"><picture><source media="(prefers-color-scheme: dark)" srcset="./project1-dark.svg"><img src="./project1-light.svg" width="49%" alt="RK Racing · Multi-page HTML and CSS website"></picture></a>
 
-## Technologies
+<a href="https://github.com/kirubhakaran-dev/java293"><picture><source media="(prefers-color-scheme: dark)" srcset="./project2-dark.svg"><img src="./project2-light.svg" width="49%" alt="Core Java exercises · Recursion, exceptions and files"></picture></a> <a href="https://github.com/kirubhakaran-dev/My-React-learnings"><picture><source media="(prefers-color-scheme: dark)" srcset="./project3-dark.svg"><img src="./project3-light.svg" width="49%" alt="React practice · JavaScript exercises"></picture></a>
 
-| Area | Tools |
-| --- | --- |
-| Backend | Java, Spring Boot, Spring Data JPA, REST APIs |
-| Frontend | JavaScript, React, HTML, CSS, Bootstrap |
-| Database | MySQL |
-| Development | Git, Maven, Postman, VS Code, Spring Tool Suite |
+<p align="center"><a href="https://www.linkedin.com/in/kirubhakaran-r-dev/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/kirubhakaran-dev?tab=repositories"><strong>Browse repositories ↗</strong></a></p>
 
-## Java practice
-
-My [Core Java exercises](https://github.com/kirubhakaran-dev/java293) cover topics including method overloading, recursion, exception handling and file operations.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./footer-dark.svg"><img src="./footer-light.svg" width="100%" alt="git push origin main — Everything up-to-date"></picture>
