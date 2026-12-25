@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./intro-dark.svg"><img src="./intro-light.svg" width="100%" alt="Kirubhakaran R | Java Full Stack Developer in Chennai, India. Open to entry-level roles."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirubhakaran-dev/kirubhakaran-dev/68aef2a8374fa78d2498bcb7c8e389a29eb3b21d/intro-dark.svg"><img src="https://raw.githubusercontent.com/kirubhakaran-dev/kirubhakaran-dev/68aef2a8374fa78d2498bcb7c8e389a29eb3b21d/intro-light.svg" width="100%" alt="Kirubhakaran R | Java Full Stack Developer in Chennai, India. Open to entry-level roles."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg"><img src="./about-light.svg" width="100%" alt="I build Spring Boot REST APIs with MySQL and React storefronts. MSc Mathematics, Alagappa University."></picture>
 
